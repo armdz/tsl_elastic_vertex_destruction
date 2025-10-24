@@ -95,7 +95,7 @@ function init() {
 
   //
 
-  const text_geo = new TextGeometry('NUEVOS', {
+  const text_geo = new TextGeometry('KUSHAL', {
     font: Resources.font,
     size: 1.0,
     depth: 0.2,
